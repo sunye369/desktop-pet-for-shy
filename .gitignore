@@ -1,0 +1,4 @@
+node_modules/
+ssh_public_key.txt
+dist/
+.DS_Store

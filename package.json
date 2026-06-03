@@ -1,0 +1,25 @@
+{
+  "name": "nailong-desktop-pet",
+  "version": "1.0.0",
+  "description": "奶龙桌面宠物 - A cute desktop pet in Nai Long style",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "keywords": [
+    "desktop-pet",
+    "nailong",
+    "electron"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.34.5",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "electron": "42.3.0"
+  },
+  "type": "commonjs"
+}

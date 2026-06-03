@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -c /e/firstcc/src/constants.js)",
+      "Bash(node -c /e/firstcc/src/utils.js)",
+      "Bash(node -c /e/firstcc/src/pet-character.js)",
+      "Bash(node -c /e/firstcc/src/animation-controller.js)",
+      "Bash(node -c /e/firstcc/src/interaction-manager.js)",
+      "Bash(node *)",
+      "Bash(npm install *)",
+      "Bash(npx electron *)",
+      "Bash(python *)",
+      "Bash(pip list *)",
+      "Bash(where python *)",
+      "Bash(pip install *)",
+      "Bash(where npx *)",
+      "Bash(npx --version)",
+      "Bash(npm init *)",
+      "Bash(where python3 *)",
+      "Read(//c/Users/Administrator/AppData/Local/Microsoft/WindowsApps/**)",
+      "Bash(winget *)",
+      "Bash(\"/c/Users/Administrator/AppData/Local/Programs/Python/Python312/python.exe\" --version)",
+      "Bash(\"/c/Users/Administrator/AppData/Local/Programs/Python/Python312/python.exe\" -m pip --version)",
+      "Bash(mkdir -p /d/python-envs)",
+      "Bash(\"/c/Users/Administrator/AppData/Local/Programs/Python/Python312/python.exe\" -m venv /d/python-envs/myenv)",
+      "Bash(/d/python-envs/myenv/Scripts/python.exe *)",
+      "WebSearch",
+      "Bash(git --version)",
+      "Bash(git config *)",
+      "Bash(gh --version)",
+      "Bash(/c/Program Files/GitHub CLI/gh auth *)",
+      "Bash(git ls-remote *)",
+      "Bash(/c/Program Files/GitHub CLI/gh api *)",
+      "Bash(ssh *)",
+      "Bash(netsh winhttp *)",
+      "Bash(reg query *)",
+      "Bash(ssh-keygen *)",
+      "Bash(/c/Program Files/GitHub CLI/gh ssh-key *)"
+    ]
+  }
+}

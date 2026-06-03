@@ -1,0 +1,5 @@
+cd E:\firstcc
+
+npm config set electron_mirror "https://npmmirror.com/mirrors/electron/"
+npm config set proxy "http://127.0.0.1:10809"
+npm config set https-proxy "http://127.0.0.1:10809"
